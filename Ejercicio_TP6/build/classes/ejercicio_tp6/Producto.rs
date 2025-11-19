@@ -1,0 +1,3 @@
+ejercicio_tp6.Inventario
+ejercicio_tp6.Producto
+ejercicio_tp6.CategoriaProducto

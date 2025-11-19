@@ -1,0 +1,13 @@
+# Archivos compilados
+*.class
+*.jar
+
+# Carpetas de compilación
+/bin/
+/build/
+/out/
+
+# Archivos específicos de IDE
+*.iml
+.idea/
+.nbproject/private/

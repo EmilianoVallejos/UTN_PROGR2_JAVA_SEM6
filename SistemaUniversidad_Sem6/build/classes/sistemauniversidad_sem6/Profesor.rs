@@ -1,0 +1,3 @@
+sistemauniversidad_sem6.Profesor
+sistemauniversidad_sem6.Universidad
+sistemauniversidad_sem6.Curso
